@@ -1,14 +1,11 @@
 "use client";
 import { FloatingDock } from "@/components/ui/floating-dock";
 import {
-  IconBrandGithub,
-  IconBrandX,
   IconHome,
   IconDeviceDesktopCode,
   IconUser,
   IconSun,
   IconMoon,
-  IconBrandLinkedin,
   IconLink,
   IconBriefcase,
   IconNotebook,
@@ -19,7 +16,6 @@ import { useTheme } from "@/lib/theme-provider";
 import { LogoSvg } from "@/components/logo";
 import { useSmoothScroll } from "@/hooks/use-smooth-scroll";
 import { useResumeModal } from "@/components/resume-modal";
-import { site } from "@/lib/site";
 
 export default function Dock() {
   const { theme, toggleTheme } = useTheme();
@@ -103,39 +99,21 @@ export default function Dock() {
       ),
       href: "https://wearemasons.com",
       mobile: true,
+      desktop: false,
     },
     {
       title: "Links",
       icon: <IconLink className={iconClass} />,
       href: "/links",
       mobile: true,
-    },
-    {
-      title: "LinkedIn",
-      icon: <IconBrandLinkedin className={iconClass} />,
-      href: site.socials.find((s) => s.label === "LinkedIn")?.href,
-      rel: "me noopener noreferrer",
-      mobile: false,
-    },
-    {
-      title: "X",
-      icon: <IconBrandX className={iconClass} />,
-      href: site.socials.find((s) => s.label === "X")?.href,
-      rel: "me noopener noreferrer",
-      mobile: false,
-    },
-    {
-      title: "GitHub",
-      icon: <IconBrandGithub className={iconClass} />,
-      href: site.socials.find((s) => s.label === "GitHub")?.href,
-      rel: "me noopener noreferrer",
-      mobile: false,
+      desktop: false,
     },
     {
       title: "Resume",
       icon: <IconDownload className={iconClass} />,
       onClick: openResumeModal,
       mobile: true,
+      desktop: false,
     },
     {
       title: "Toggle theme",

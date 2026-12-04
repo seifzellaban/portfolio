@@ -12,7 +12,7 @@ export const site = {
   email: "seifzellaban@gmail.com",
   location: "Cairo, Egypt",
   timeZone: "Africa/Cairo",
-  availability: "Available for freelance work",
+  availability: "Accepting select studio projects",
   organization: {
     name: "Masons",
     alternateName: "Masons Studio",
