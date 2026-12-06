@@ -104,10 +104,11 @@ export default function Hero() {
             flipOnClick={true}
           />
         </div>
-        {/* Tonal framing: strong contrast behind text & masthead, open right mosaic, smooth bottom fade */}
+        {/* Tonal framing: centered vertical balance on mobile, left-to-right split on desktop */}
         <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-background/92 via-background/55 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 via-48% to-transparent" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_56%_60%_at_28%_52%,var(--background)_0%,transparent_78%)] opacity-92" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background/88 via-background/68 via-45% to-transparent lg:hidden" />
+        <div className="absolute inset-0 hidden bg-gradient-to-r from-background/95 via-background/80 via-48% to-transparent lg:block" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_88%_48%_at_50%_30%,var(--background)_0%,transparent_78%)] opacity-88 lg:bg-[radial-gradient(ellipse_56%_60%_at_28%_52%,var(--background)_0%,transparent_78%)] lg:opacity-92" />
         <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-background via-background/65 to-transparent" />
       </div>
 
